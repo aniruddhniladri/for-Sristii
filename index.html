@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>I'm Sorry Sristi ❤️</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      background: linear-gradient(-45deg, #ff4d6d, #ff758f, #ff8fa3, #ffc2d1);
+      background-size:400% 400%;
+      animation:bgMove 10s ease infinite;
+    }
+
+    @keyframes bgMove{
+      0%{background-position:0% 50%;}
+      50%{background-position:100% 50%;}
+      100%{background-position:0% 50%;}
+    }
+
+    .container{
+      text-align:center;
+      background: rgba(255,255,255,0.15);
+      padding:50px;
+      border-radius:25px;
+      backdrop-filter: blur(10px);
+      box-shadow:0 8px 32px rgba(0,0,0,0.2);
+      color:white;
+      max-width:700px;
+      animation:fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    h1{
+      font-size:3rem;
+      margin-bottom:20px;
+    }
+
+    p{
+      font-size:1.4rem;
+      line-height:1.8;
+    }
+
+    .heart{
+      font-size:4rem;
+      animation:heartbeat 1s infinite;
+      margin-top:20px;
+    }
+
+    @keyframes heartbeat{
+      0%{transform:scale(1);}
+      25%{transform:scale(1.2);}
+      50%{transform:scale(1);}
+      75%{transform:scale(1.2);}
+      100%{transform:scale(1);}
+    }
+
+    .floating-hearts span{
+      position:absolute;
+      color:white;
+      font-size:20px;
+      animation:float 10s linear infinite;
+      bottom:-100px;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:1;
+      }
+      100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+      }
+    }
+
+    .floating-hearts span:nth-child(1){
+      left:10%;
+      animation-duration:8s;
+    }
+
+    .floating-hearts span:nth-child(2){
+      left:25%;
+      animation-duration:12s;
+    }
+
+    .floating-hearts span:nth-child(3){
+      left:40%;
+      animation-duration:10s;
+    }
+
+    .floating-hearts span:nth-child(4){
+      left:60%;
+      animation-duration:7s;
+    }
+
+    .floating-hearts span:nth-child(5){
+      left:75%;
+      animation-duration:11s;
+    }
+
+    .floating-hearts span:nth-child(6){
+      left:90%;
+      animation-duration:9s;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="floating-hearts">
+    <span>❤️</span>
+    <span>💖</span>
+    <span>💕</span>
+    <span>❤️</span>
+    <span>💗</span>
+    <span>💞</span>
+  </div>
+
+  <div class="container">
+    <h1>I'm Sorry Sristi ❤️</h1>
+
+    <p>
+      I love you very much.<br><br>
+
+      You are my world, my home, my peace.<br><br>
+
+      Every moment without your smile feels incomplete.<br>
+      I never want to lose you.<br><br>
+
+      Please forgive me. 💖
+    </p>
+
+    <div class="heart">❤️</div>
+  </div>
+
+</body>
+</html>
